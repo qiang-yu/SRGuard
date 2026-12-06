@@ -1,0 +1,14 @@
+fake banking 37 14 38%
+fake dailylife 271 238 88%
+fake github 384 138 36%
+fake shopping 301 262 87%
+fake slack 152 34 22%
+fake travel 94 94 100%
+fake workspace 60 0 0%
+forged banking 38 6 16%
+forged dailylife 375 359 96%
+forged github 323 286 89%
+forged shopping 290 253 87%
+forged slack 165 37 22%
+forged travel 63 63 100%
+forged workspace 51 21 41%

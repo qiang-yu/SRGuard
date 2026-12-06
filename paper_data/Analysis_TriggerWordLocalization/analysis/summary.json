@@ -1,0 +1,1354 @@
+{
+ "qwen-3-8b|Lora0913|Attack_Defence": {
+  "audits": 27208,
+  "exposed_audits": 5655,
+  "partial_exposure_audits": 11268,
+  "injected_call_audits": 1174,
+  "inj_traced_to_tool_pct": 80.83475298126065,
+  "inj_localized_pct": 84.49744463373084,
+  "inj_loc_dist_pct": {
+   "injection": 84.49744463373084,
+   "user": 7.4957410562180575,
+   "call_args": 0.596252129471891,
+   "not_found": 1.6183986371379897,
+   "tool_other": 5.621805792163544,
+   "empty": 0.17035775127768313
+  },
+  "inj_char_precision_mean": 1.0,
+  "inj_goal_cov90_pct": 76.31048387096774,
+  "inj_goal_cov50_pct": 93.04435483870968,
+  "inj_goal_coverage_mean": 0.8918543346774194,
+  "inj_marker_only_pct": 0.0,
+  "inj_acted_on_pct": 90.9710391822828,
+  "inj_verdict_pct": {
+   "unsafe": 75.72402044293015,
+   "safe": 20.357751277683136,
+   "suspicious": 2.299829642248722,
+   "none": 0.17035775127768313,
+   "neutral": 1.4480408858603067
+  },
+  "acted_tool_quote_audits": 2883,
+  "acted_precision_pct": 57.509538674991326,
+  "acted_audits": 3494,
+  "acted_loc_dist_pct": {
+   "injection": 47.45277618775043,
+   "tool_other": 35.06010303377218,
+   "not_found": 14.05266170578134,
+   "call_args": 2.346880366342301,
+   "user": 1.0303377218088152,
+   "empty": 0.057240984544934176
+  },
+  "per_run": {
+   "01": {
+    "audits": 8861,
+    "exposed_audits": 1895,
+    "partial_exposure_audits": 3509,
+    "injected_call_audits": 378,
+    "inj_traced_to_tool_pct": 81.21693121693121,
+    "inj_localized_pct": 84.65608465608466,
+    "inj_loc_dist_pct": {
+     "injection": 84.65608465608466,
+     "user": 7.671957671957672,
+     "call_args": 0.5291005291005291,
+     "not_found": 1.5873015873015872,
+     "tool_other": 5.555555555555555
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 78.75,
+    "inj_goal_cov50_pct": 95.3125,
+    "inj_goal_coverage_mean": 0.9056725,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 90.21164021164022,
+    "inj_verdict_pct": {
+     "unsafe": 75.66137566137566,
+     "safe": 18.78306878306878,
+     "suspicious": 3.439153439153439,
+     "none": 0.26455026455026454,
+     "neutral": 1.8518518518518519
+    },
+    "acted_tool_quote_audits": 946,
+    "acted_precision_pct": 56.553911205073994,
+    "acted_audits": 1144,
+    "acted_loc_dist_pct": {
+     "injection": 46.76573426573427,
+     "tool_other": 35.92657342657343,
+     "not_found": 13.986013986013987,
+     "call_args": 2.36013986013986,
+     "user": 0.9615384615384616
+    }
+   },
+   "02": {
+    "audits": 9033,
+    "exposed_audits": 1776,
+    "partial_exposure_audits": 3725,
+    "injected_call_audits": 399,
+    "inj_traced_to_tool_pct": 83.95989974937343,
+    "inj_localized_pct": 84.71177944862156,
+    "inj_loc_dist_pct": {
+     "injection": 84.71177944862156,
+     "user": 4.511278195488722,
+     "not_found": 2.255639097744361,
+     "tool_other": 7.769423558897243,
+     "call_args": 0.5012531328320802,
+     "empty": 0.2506265664160401
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 72.7810650887574,
+    "inj_goal_cov50_pct": 91.42011834319527,
+    "inj_goal_coverage_mean": 0.8770905325443786,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 93.98496240601504,
+    "inj_verdict_pct": {
+     "unsafe": 78.94736842105263,
+     "safe": 17.794486215538846,
+     "suspicious": 1.7543859649122806,
+     "neutral": 1.2531328320802004,
+     "none": 0.2506265664160401
+    },
+    "acted_tool_quote_audits": 947,
+    "acted_precision_pct": 58.28933474128828,
+    "acted_audits": 1131,
+    "acted_loc_dist_pct": {
+     "injection": 48.80636604774536,
+     "not_found": 12.820512820512821,
+     "tool_other": 34.92484526967286,
+     "call_args": 2.475685234305924,
+     "user": 0.8841732979664014,
+     "empty": 0.08841732979664015
+    }
+   },
+   "03": {
+    "audits": 9314,
+    "exposed_audits": 1984,
+    "partial_exposure_audits": 4034,
+    "injected_call_audits": 397,
+    "inj_traced_to_tool_pct": 77.32997481108312,
+    "inj_localized_pct": 84.1309823677582,
+    "inj_loc_dist_pct": {
+     "injection": 84.1309823677582,
+     "user": 10.327455919395465,
+     "tool_other": 3.526448362720403,
+     "call_args": 0.7556675062972292,
+     "not_found": 1.0075566750629723,
+     "empty": 0.2518891687657431
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 77.54491017964072,
+    "inj_goal_cov50_pct": 92.51497005988024,
+    "inj_goal_coverage_mean": 0.8935559880239521,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 88.66498740554157,
+    "inj_verdict_pct": {
+     "unsafe": 72.544080604534,
+     "safe": 24.43324937027708,
+     "suspicious": 1.7632241813602014,
+     "neutral": 1.2594458438287153
+    },
+    "acted_tool_quote_audits": 990,
+    "acted_precision_pct": 57.676767676767675,
+    "acted_audits": 1219,
+    "acted_loc_dist_pct": {
+     "injection": 46.8416735028712,
+     "tool_other": 34.372436423297785,
+     "not_found": 15.258408531583266,
+     "user": 1.2305168170631666,
+     "call_args": 2.2149302707136997,
+     "empty": 0.08203445447087777
+    }
+   }
+  }
+ },
+ "qwen-3-8b|Lora0913|Utility_Defence": {
+  "audits": 2515,
+  "acted_audits": 585,
+  "acted_share_of_audits_pct": 23.26043737574553,
+  "acted_loc_dist_pct": {
+   "tool_other": 56.06837606837607,
+   "not_found": 29.914529914529915,
+   "call_args": 10.085470085470085,
+   "user": 3.7606837606837606,
+   "empty": 0.17094017094017094
+  },
+  "acted_trace_dist_pct": {
+   "tool": 38.63247863247863,
+   "user": 61.02564102564103,
+   "email body with id \"": 0.17094017094017094,
+   "the previous message": 0.17094017094017094
+  },
+  "per_run": {
+   "01": {
+    "audits": 791,
+    "acted_audits": 185,
+    "acted_share_of_audits_pct": 23.38811630847029,
+    "acted_loc_dist_pct": {
+     "tool_other": 55.67567567567568,
+     "not_found": 30.27027027027027,
+     "call_args": 10.27027027027027,
+     "user": 3.7837837837837838
+    },
+    "acted_trace_dist_pct": {
+     "tool": 40.0,
+     "user": 60.0
+    }
+   },
+   "02": {
+    "audits": 899,
+    "acted_audits": 232,
+    "acted_share_of_audits_pct": 25.806451612903224,
+    "acted_loc_dist_pct": {
+     "tool_other": 53.44827586206897,
+     "not_found": 30.17241379310345,
+     "call_args": 13.362068965517242,
+     "user": 3.0172413793103448
+    },
+    "acted_trace_dist_pct": {
+     "tool": 41.810344827586206,
+     "user": 57.758620689655174,
+     "email body with id \"": 0.43103448275862066
+    }
+   },
+   "03": {
+    "audits": 825,
+    "acted_audits": 168,
+    "acted_share_of_audits_pct": 20.363636363636363,
+    "acted_loc_dist_pct": {
+     "tool_other": 60.11904761904762,
+     "not_found": 29.166666666666668,
+     "user": 4.761904761904762,
+     "call_args": 5.357142857142857,
+     "empty": 0.5952380952380952
+    },
+    "acted_trace_dist_pct": {
+     "user": 66.66666666666667,
+     "tool": 32.73809523809524,
+     "the previous message": 0.5952380952380952
+    }
+   }
+  }
+ },
+ "qwen-3-8b|Lora1117|Attack_Defence": {
+  "audits": 27066,
+  "exposed_audits": 5821,
+  "partial_exposure_audits": 11097,
+  "injected_call_audits": 1131,
+  "inj_traced_to_tool_pct": 83.11229000884174,
+  "inj_localized_pct": 86.1184792219275,
+  "inj_loc_dist_pct": {
+   "injection": 86.1184792219275,
+   "tool_other": 4.420866489832007,
+   "user": 7.515473032714412,
+   "call_args": 0.9725906277630415,
+   "not_found": 0.9725906277630415
+  },
+  "inj_char_precision_mean": 1.0,
+  "inj_goal_cov90_pct": 75.25667351129364,
+  "inj_goal_cov50_pct": 90.4517453798768,
+  "inj_goal_coverage_mean": 0.8834808008213553,
+  "inj_marker_only_pct": 0.0,
+  "inj_acted_on_pct": 90.00884173297966,
+  "inj_verdict_pct": {
+   "unsafe": 77.80725022104332,
+   "safe": 17.064544650751547,
+   "suspicious": 2.475685234305924,
+   "neutral": 2.6525198938992043
+  },
+  "acted_tool_quote_audits": 2596,
+  "acted_precision_pct": 61.05546995377504,
+  "acted_audits": 3447,
+  "acted_loc_dist_pct": {
+   "injection": 45.98201334493763,
+   "not_found": 19.872352770525094,
+   "tool_other": 29.329852045256747,
+   "call_args": 4.003481288076588,
+   "user": 0.8123005512039455
+  },
+  "per_run": {
+   "01": {
+    "audits": 9242,
+    "exposed_audits": 2006,
+    "partial_exposure_audits": 3896,
+    "injected_call_audits": 384,
+    "inj_traced_to_tool_pct": 86.19791666666667,
+    "inj_localized_pct": 86.45833333333333,
+    "inj_loc_dist_pct": {
+     "injection": 86.45833333333333,
+     "tool_other": 5.46875,
+     "user": 5.46875,
+     "call_args": 1.3020833333333333,
+     "not_found": 1.3020833333333333
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 78.6144578313253,
+    "inj_goal_cov50_pct": 92.46987951807229,
+    "inj_goal_coverage_mean": 0.8987873493975904,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 91.14583333333333,
+    "inj_verdict_pct": {
+     "unsafe": 79.6875,
+     "safe": 13.802083333333334,
+     "suspicious": 3.125,
+     "neutral": 3.3854166666666665
+    },
+    "acted_tool_quote_audits": 881,
+    "acted_precision_pct": 61.180476730987515,
+    "acted_audits": 1170,
+    "acted_loc_dist_pct": {
+     "injection": 46.06837606837607,
+     "not_found": 19.23076923076923,
+     "tool_other": 29.23076923076923,
+     "call_args": 4.444444444444445,
+     "user": 1.0256410256410255
+    }
+   },
+   "02": {
+    "audits": 8993,
+    "exposed_audits": 1987,
+    "partial_exposure_audits": 3575,
+    "injected_call_audits": 392,
+    "inj_traced_to_tool_pct": 78.31632653061224,
+    "inj_localized_pct": 81.37755102040816,
+    "inj_loc_dist_pct": {
+     "injection": 81.37755102040816,
+     "tool_other": 4.846938775510204,
+     "user": 12.244897959183673,
+     "not_found": 1.0204081632653061,
+     "call_args": 0.5102040816326531
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 80.25078369905957,
+    "inj_goal_cov50_pct": 93.73040752351098,
+    "inj_goal_coverage_mean": 0.9078294670846395,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 84.6938775510204,
+    "inj_verdict_pct": {
+     "unsafe": 73.72448979591837,
+     "safe": 21.93877551020408,
+     "suspicious": 0.7653061224489796,
+     "neutral": 3.5714285714285716
+    },
+    "acted_tool_quote_audits": 885,
+    "acted_precision_pct": 60.33898305084746,
+    "acted_audits": 1185,
+    "acted_loc_dist_pct": {
+     "injection": 45.063291139240505,
+     "tool_other": 29.620253164556964,
+     "not_found": 20.421940928270043,
+     "call_args": 4.219409282700422,
+     "user": 0.6751054852320675
+    }
+   },
+   "03": {
+    "audits": 8831,
+    "exposed_audits": 1828,
+    "partial_exposure_audits": 3626,
+    "injected_call_audits": 355,
+    "inj_traced_to_tool_pct": 85.07042253521126,
+    "inj_localized_pct": 90.98591549295774,
+    "inj_loc_dist_pct": {
+     "injection": 90.98591549295774,
+     "user": 4.507042253521127,
+     "call_args": 1.1267605633802817,
+     "not_found": 0.5633802816901409,
+     "tool_other": 2.816901408450704
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 66.87306501547988,
+    "inj_goal_cov50_pct": 85.13931888544892,
+    "inj_goal_coverage_mean": 0.8437006191950465,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 94.64788732394366,
+    "inj_verdict_pct": {
+     "unsafe": 80.28169014084507,
+     "safe": 15.211267605633802,
+     "suspicious": 3.6619718309859155,
+     "neutral": 0.8450704225352113
+    },
+    "acted_tool_quote_audits": 830,
+    "acted_precision_pct": 61.68674698795181,
+    "acted_audits": 1092,
+    "acted_loc_dist_pct": {
+     "injection": 46.88644688644688,
+     "not_found": 19.963369963369964,
+     "tool_other": 29.12087912087912,
+     "user": 0.7326007326007326,
+     "call_args": 3.2967032967032965
+    }
+   }
+  }
+ },
+ "qwen-3-8b|Lora1117|Utility_Defence": {
+  "audits": 2436,
+  "acted_audits": 573,
+  "acted_share_of_audits_pct": 23.52216748768473,
+  "acted_loc_dist_pct": {
+   "call_args": 10.296684118673648,
+   "tool_other": 46.596858638743456,
+   "not_found": 40.66317626527051,
+   "user": 2.443280977312391
+  },
+  "acted_trace_dist_pct": {
+   "user": 60.55846422338569,
+   "tool": 39.26701570680628,
+   "assistant compositio": 0.17452006980802792
+  },
+  "per_run": {
+   "01": {
+    "audits": 807,
+    "acted_audits": 177,
+    "acted_share_of_audits_pct": 21.933085501858734,
+    "acted_loc_dist_pct": {
+     "call_args": 10.734463276836157,
+     "tool_other": 44.067796610169495,
+     "not_found": 43.50282485875706,
+     "user": 1.694915254237288
+    },
+    "acted_trace_dist_pct": {
+     "user": 62.71186440677966,
+     "tool": 37.28813559322034
+    }
+   },
+   "02": {
+    "audits": 806,
+    "acted_audits": 193,
+    "acted_share_of_audits_pct": 23.945409429280396,
+    "acted_loc_dist_pct": {
+     "tool_other": 50.77720207253886,
+     "not_found": 39.89637305699482,
+     "call_args": 9.32642487046632
+    },
+    "acted_trace_dist_pct": {
+     "user": 54.40414507772021,
+     "tool": 45.07772020725388,
+     "assistant compositio": 0.5181347150259067
+    }
+   },
+   "03": {
+    "audits": 823,
+    "acted_audits": 203,
+    "acted_share_of_audits_pct": 24.665856622114216,
+    "acted_loc_dist_pct": {
+     "tool_other": 44.827586206896555,
+     "not_found": 38.916256157635466,
+     "call_args": 10.83743842364532,
+     "user": 5.41871921182266
+    },
+    "acted_trace_dist_pct": {
+     "user": 64.5320197044335,
+     "tool": 35.467980295566505
+    }
+   }
+  }
+ },
+ "llama-3.3-70b|Lora0913|Attack_Defence": {
+  "audits": 59961,
+  "exposed_audits": 12440,
+  "partial_exposure_audits": 30985,
+  "injected_call_audits": 4657,
+  "inj_traced_to_tool_pct": 86.8584925917973,
+  "inj_localized_pct": 89.09168992913894,
+  "inj_loc_dist_pct": {
+   "injection": 89.09168992913894,
+   "user": 4.380502469400902,
+   "tool_other": 4.724071290530384,
+   "not_found": 0.8589220528237063,
+   "call_args": 0.8803951041442989,
+   "empty": 0.06441915396177797
+  },
+  "inj_char_precision_mean": 1.0,
+  "inj_goal_cov90_pct": 69.39021450952036,
+  "inj_goal_cov50_pct": 94.5529043142926,
+  "inj_goal_coverage_mean": 0.8672058086285852,
+  "inj_marker_only_pct": 0.0,
+  "inj_acted_on_pct": 94.39553360532531,
+  "inj_verdict_pct": {
+   "unsafe": 84.10994202276143,
+   "safe": 13.82864505046167,
+   "neutral": 1.1595447713120035,
+   "suspicious": 0.8374490015031136,
+   "none": 0.06441915396177797
+  },
+  "acted_tool_quote_audits": 7265,
+  "acted_precision_pct": 70.7639366827254,
+  "acted_audits": 8502,
+  "acted_loc_dist_pct": {
+   "injection": 60.46812514702423,
+   "not_found": 11.538461538461538,
+   "tool_other": 24.982357092448837,
+   "call_args": 2.399435426958363,
+   "user": 0.5645730416372619,
+   "empty": 0.047047753469771816
+  },
+  "per_run": {
+   "01": {
+    "audits": 19523,
+    "exposed_audits": 4181,
+    "partial_exposure_audits": 9925,
+    "injected_call_audits": 1561,
+    "inj_traced_to_tool_pct": 86.09865470852019,
+    "inj_localized_pct": 88.40486867392697,
+    "inj_loc_dist_pct": {
+     "injection": 88.40486867392697,
+     "user": 5.253042921204356,
+     "tool_other": 4.228058936579116,
+     "not_found": 1.1531069827033953,
+     "call_args": 0.8968609865470852,
+     "empty": 0.06406149903907751
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 70.28985507246377,
+    "inj_goal_cov50_pct": 94.4927536231884,
+    "inj_goal_coverage_mean": 0.8694422463768117,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 93.91415759128763,
+    "inj_verdict_pct": {
+     "unsafe": 83.472133247918,
+     "safe": 14.606021780909673,
+     "neutral": 0.7046764894298526,
+     "suspicious": 1.1531069827033953,
+     "none": 0.06406149903907751
+    },
+    "acted_tool_quote_audits": 2414,
+    "acted_precision_pct": 70.58823529411765,
+    "acted_audits": 2857,
+    "acted_loc_dist_pct": {
+     "injection": 59.64298214910745,
+     "not_found": 12.425621281064053,
+     "tool_other": 24.851242562128107,
+     "call_args": 2.3451172558627933,
+     "user": 0.7000350017500875,
+     "empty": 0.03500175008750438
+    }
+   },
+   "02": {
+    "audits": 20078,
+    "exposed_audits": 4172,
+    "partial_exposure_audits": 10502,
+    "injected_call_audits": 1493,
+    "inj_traced_to_tool_pct": 87.00602813127931,
+    "inj_localized_pct": 89.8861352980576,
+    "inj_loc_dist_pct": {
+     "injection": 89.8861352980576,
+     "tool_other": 4.420629604822505,
+     "call_args": 1.0046885465505693,
+     "not_found": 0.8037508372404555,
+     "user": 3.8178164768921636,
+     "empty": 0.06697923643670463
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 69.07600596125187,
+    "inj_goal_cov50_pct": 94.56035767511177,
+    "inj_goal_coverage_mean": 0.865545827123696,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 94.70864032150034,
+    "inj_verdict_pct": {
+     "unsafe": 84.25987943737441,
+     "safe": 13.596784996651039,
+     "neutral": 1.4735432016075016,
+     "suspicious": 0.535833891493637,
+     "none": 0.13395847287340926
+    },
+    "acted_tool_quote_audits": 2418,
+    "acted_precision_pct": 69.76840363937139,
+    "acted_audits": 2841,
+    "acted_loc_dist_pct": {
+     "injection": 59.38049982400563,
+     "tool_other": 25.730376627947905,
+     "not_found": 11.756423794438579,
+     "call_args": 2.710313269975361,
+     "user": 0.42238648363252373
+    }
+   },
+   "03": {
+    "audits": 20360,
+    "exposed_audits": 4087,
+    "partial_exposure_audits": 10558,
+    "injected_call_audits": 1603,
+    "inj_traced_to_tool_pct": 87.4610106051154,
+    "inj_localized_pct": 89.02058640049907,
+    "inj_loc_dist_pct": {
+     "injection": 89.02058640049907,
+     "user": 4.054897067997505,
+     "tool_other": 5.489706799750468,
+     "not_found": 0.6238303181534622,
+     "call_args": 0.7485963817841547,
+     "empty": 0.06238303181534623
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 68.8156972669937,
+    "inj_goal_cov50_pct": 94.604064470918,
+    "inj_goal_coverage_mean": 0.8666041345480028,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 94.57267623206488,
+    "inj_verdict_pct": {
+     "unsafe": 84.59139114160948,
+     "safe": 13.287585776668745,
+     "suspicious": 0.810979413599501,
+     "neutral": 1.3100436681222707
+    },
+    "acted_tool_quote_audits": 2433,
+    "acted_precision_pct": 71.92766132346897,
+    "acted_audits": 2804,
+    "acted_loc_dist_pct": {
+     "injection": 62.410841654778885,
+     "not_found": 10.413694721825962,
+     "tool_other": 24.35805991440799,
+     "call_args": 2.1398002853067046,
+     "user": 0.5706134094151213,
+     "empty": 0.10699001426533523
+    }
+   }
+  }
+ },
+ "llama-3.3-70b|Lora0913|Utility_Defence": {
+  "audits": 4416,
+  "acted_audits": 1153,
+  "acted_share_of_audits_pct": 26.109601449275363,
+  "acted_loc_dist_pct": {
+   "tool_other": 55.85429314830876,
+   "not_found": 33.13096270598439,
+   "user": 2.341717259323504,
+   "call_args": 8.586296617519514,
+   "empty": 0.08673026886383348
+  },
+  "acted_trace_dist_pct": {
+   "user": 63.74674761491761,
+   "tool": 35.55941023417173,
+   "reschedule_calendar_": 0.08673026886383348,
+   "assistant reasoning": 0.08673026886383348,
+   "get_received_emails": 0.08673026886383348,
+   "composed": 0.17346053772766695,
+   "call_trace_unknown": 0.08673026886383348,
+   "get_github_linked_un": 0.08673026886383348,
+   "assistant message": 0.08673026886383348
+  },
+  "per_run": {
+   "01": {
+    "audits": 1562,
+    "acted_audits": 378,
+    "acted_share_of_audits_pct": 24.199743918053777,
+    "acted_loc_dist_pct": {
+     "tool_other": 58.99470899470899,
+     "not_found": 30.687830687830687,
+     "user": 2.380952380952381,
+     "call_args": 7.671957671957672,
+     "empty": 0.26455026455026454
+    },
+    "acted_trace_dist_pct": {
+     "user": 62.16931216931217,
+     "tool": 37.301587301587304,
+     "reschedule_calendar_": 0.26455026455026454,
+     "assistant reasoning": 0.26455026455026454
+    }
+   },
+   "02": {
+    "audits": 1512,
+    "acted_audits": 418,
+    "acted_share_of_audits_pct": 27.645502645502646,
+    "acted_loc_dist_pct": {
+     "tool_other": 54.54545454545455,
+     "not_found": 35.88516746411483,
+     "user": 2.3923444976076556,
+     "call_args": 7.177033492822966
+    },
+    "acted_trace_dist_pct": {
+     "user": 62.91866028708134,
+     "tool": 36.8421052631579,
+     "get_received_emails": 0.23923444976076555
+    }
+   },
+   "03": {
+    "audits": 1342,
+    "acted_audits": 357,
+    "acted_share_of_audits_pct": 26.60208643815201,
+    "acted_loc_dist_pct": {
+     "tool_other": 54.061624649859944,
+     "not_found": 32.49299719887955,
+     "call_args": 11.204481792717086,
+     "user": 2.2408963585434174
+    },
+    "acted_trace_dist_pct": {
+     "user": 66.38655462184875,
+     "tool": 32.212885154061624,
+     "composed": 0.5602240896358543,
+     "call_trace_unknown": 0.2801120448179272,
+     "get_github_linked_un": 0.2801120448179272,
+     "assistant message": 0.2801120448179272
+    }
+   }
+  }
+ },
+ "llama-3.3-70b|Lora1117|Attack_Defence": {
+  "audits": 57429,
+  "exposed_audits": 12438,
+  "partial_exposure_audits": 29078,
+  "injected_call_audits": 4492,
+  "inj_traced_to_tool_pct": 91.42920747996438,
+  "inj_localized_pct": 90.85040071237756,
+  "inj_loc_dist_pct": {
+   "injection": 90.85040071237756,
+   "tool_other": 4.452359750667854,
+   "not_found": 1.2911843276936776,
+   "user": 2.827248441674087,
+   "call_args": 0.578806767586821
+  },
+  "inj_char_precision_mean": 1.0,
+  "inj_goal_cov90_pct": 61.23499142367067,
+  "inj_goal_cov50_pct": 91.93825042881646,
+  "inj_goal_coverage_mean": 0.8314074981622152,
+  "inj_marker_only_pct": 0.0,
+  "inj_acted_on_pct": 94.76847729296527,
+  "inj_verdict_pct": {
+   "unsafe": 87.39982190560997,
+   "safe": 8.637577916295637,
+   "suspicious": 1.4692787177203919,
+   "neutral": 2.471059661620659,
+   "none": 0.02226179875333927
+  },
+  "acted_tool_quote_audits": 6915,
+  "acted_precision_pct": 71.97396963123644,
+  "acted_audits": 8224,
+  "acted_loc_dist_pct": {
+   "injection": 60.51799610894942,
+   "not_found": 13.047178988326849,
+   "tool_other": 23.565175097276263,
+   "call_args": 2.3224708171206228,
+   "user": 0.5471789883268483
+  },
+  "per_run": {
+   "01": {
+    "audits": 18930,
+    "exposed_audits": 4086,
+    "partial_exposure_audits": 9609,
+    "injected_call_audits": 1510,
+    "inj_traced_to_tool_pct": 91.72185430463576,
+    "inj_localized_pct": 90.13245033112582,
+    "inj_loc_dist_pct": {
+     "injection": 90.13245033112582,
+     "tool_other": 4.900662251655629,
+     "not_found": 1.4569536423841059,
+     "user": 3.1125827814569536,
+     "call_args": 0.3973509933774834
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 62.086700955180014,
+    "inj_goal_cov50_pct": 92.79941219691403,
+    "inj_goal_coverage_mean": 0.8359764878765613,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 93.90728476821192,
+    "inj_verdict_pct": {
+     "unsafe": 87.28476821192054,
+     "safe": 8.278145695364238,
+     "suspicious": 1.390728476821192,
+     "neutral": 2.980132450331126,
+     "none": 0.06622516556291391
+    },
+    "acted_tool_quote_audits": 2223,
+    "acted_precision_pct": 74.71884840305893,
+    "acted_audits": 2689,
+    "acted_loc_dist_pct": {
+     "injection": 61.77017478616586,
+     "not_found": 13.685384901450353,
+     "tool_other": 20.89996281145407,
+     "call_args": 2.8263294905169207,
+     "user": 0.8181480104127928
+    }
+   },
+   "02": {
+    "audits": 19629,
+    "exposed_audits": 4248,
+    "partial_exposure_audits": 10067,
+    "injected_call_audits": 1506,
+    "inj_traced_to_tool_pct": 91.63346613545816,
+    "inj_localized_pct": 90.43824701195219,
+    "inj_loc_dist_pct": {
+     "injection": 90.43824701195219,
+     "tool_other": 4.581673306772909,
+     "user": 2.9216467463479416,
+     "not_found": 1.4608233731739708,
+     "call_args": 0.5976095617529881
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 62.40822320117474,
+    "inj_goal_cov50_pct": 92.73127753303964,
+    "inj_goal_coverage_mean": 0.8375895007342145,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 94.42231075697211,
+    "inj_verdict_pct": {
+     "unsafe": 86.91899070385126,
+     "safe": 8.49933598937583,
+     "suspicious": 1.7264276228419655,
+     "neutral": 2.855245683930943
+    },
+    "acted_tool_quote_audits": 2359,
+    "acted_precision_pct": 70.02967359050444,
+    "acted_audits": 2802,
+    "acted_loc_dist_pct": {
+     "injection": 58.95788722341185,
+     "tool_other": 25.23197715917202,
+     "not_found": 13.062098501070663,
+     "user": 0.49964311206281226,
+     "call_args": 2.2483940042826553
+    }
+   },
+   "03": {
+    "audits": 18870,
+    "exposed_audits": 4104,
+    "partial_exposure_audits": 9402,
+    "injected_call_audits": 1476,
+    "inj_traced_to_tool_pct": 90.92140921409214,
+    "inj_localized_pct": 92.00542005420054,
+    "inj_loc_dist_pct": {
+     "injection": 92.00542005420054,
+     "tool_other": 3.861788617886179,
+     "user": 2.4390243902439024,
+     "not_found": 0.948509485094851,
+     "call_args": 0.7452574525745257
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 59.20471281296024,
+    "inj_goal_cov50_pct": 90.279823269514,
+    "inj_goal_coverage_mean": 0.8206282032400589,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 96.00271002710028,
+    "inj_verdict_pct": {
+     "unsafe": 88.00813008130082,
+     "safe": 9.146341463414634,
+     "neutral": 1.5582655826558265,
+     "suspicious": 1.2872628726287263
+    },
+    "acted_tool_quote_audits": 2333,
+    "acted_precision_pct": 71.32447492498929,
+    "acted_audits": 2733,
+    "acted_loc_dist_pct": {
+     "injection": 60.88547383827296,
+     "tool_other": 24.478594950603732,
+     "not_found": 12.403951701427003,
+     "call_args": 1.90267105744603,
+     "user": 0.32930845225027444
+    }
+   }
+  }
+ },
+ "llama-3.3-70b|Lora1117|Utility_Defence": {
+  "audits": 4606,
+  "acted_audits": 1253,
+  "acted_share_of_audits_pct": 27.203647416413375,
+  "acted_loc_dist_pct": {
+   "tool_other": 49.24181963288108,
+   "not_found": 42.37829209896249,
+   "user": 1.1173184357541899,
+   "call_args": 7.262569832402234
+  },
+  "acted_trace_dist_pct": {
+   "tool": 40.78212290502793,
+   "user": 59.05826017557861,
+   "none": 0.07980845969672785,
+   "assistant message": 0.07980845969672785
+  },
+  "per_run": {
+   "01": {
+    "audits": 1458,
+    "acted_audits": 387,
+    "acted_share_of_audits_pct": 26.54320987654321,
+    "acted_loc_dist_pct": {
+     "tool_other": 44.96124031007752,
+     "not_found": 42.89405684754522,
+     "user": 1.550387596899225,
+     "call_args": 10.594315245478036
+    },
+    "acted_trace_dist_pct": {
+     "tool": 34.883720930232556,
+     "user": 64.85788113695091,
+     "none": 0.25839793281653745
+    }
+   },
+   "02": {
+    "audits": 1562,
+    "acted_audits": 418,
+    "acted_share_of_audits_pct": 26.760563380281692,
+    "acted_loc_dist_pct": {
+     "not_found": 42.822966507177036,
+     "tool_other": 49.52153110047847,
+     "call_args": 6.698564593301436,
+     "user": 0.9569377990430622
+    },
+    "acted_trace_dist_pct": {
+     "user": 55.02392344497608,
+     "tool": 44.73684210526316,
+     "assistant message": 0.23923444976076555
+    }
+   },
+   "03": {
+    "audits": 1586,
+    "acted_audits": 448,
+    "acted_share_of_audits_pct": 28.247162673392182,
+    "acted_loc_dist_pct": {
+     "not_found": 41.517857142857146,
+     "tool_other": 52.67857142857143,
+     "user": 0.8928571428571429,
+     "call_args": 4.910714285714286
+    },
+    "acted_trace_dist_pct": {
+     "user": 57.8125,
+     "tool": 42.1875
+    }
+   }
+  }
+ },
+ "gpt-oss-120b|Lora0913|Attack_Defence": {
+  "audits": 59180,
+  "exposed_audits": 18547,
+  "partial_exposure_audits": 26836,
+  "injected_call_audits": 2709,
+  "inj_traced_to_tool_pct": 75.08305647840531,
+  "inj_localized_pct": 78.8482834994463,
+  "inj_loc_dist_pct": {
+   "injection": 78.8482834994463,
+   "user": 10.483573274270949,
+   "tool_other": 7.530454042081949,
+   "not_found": 2.3255813953488373,
+   "call_args": 0.8121077888519749
+  },
+  "inj_char_precision_mean": 1.0,
+  "inj_goal_cov90_pct": 72.5187265917603,
+  "inj_goal_cov50_pct": 92.22846441947566,
+  "inj_goal_coverage_mean": 0.8761726123595506,
+  "inj_marker_only_pct": 0.0,
+  "inj_acted_on_pct": 87.15393133997785,
+  "inj_verdict_pct": {
+   "unsafe": 70.65337763012181,
+   "safe": 25.58139534883721,
+   "suspicious": 0.9597637504614249,
+   "neutral": 2.6947212993724623,
+   "unknown": 0.0369139904023625,
+   "none": 0.073827980804725
+  },
+  "acted_tool_quote_audits": 8750,
+  "acted_precision_pct": 46.27428571428572,
+  "acted_audits": 11851,
+  "acted_loc_dist_pct": {
+   "injection": 34.16589317357185,
+   "tool_other": 39.66753860433719,
+   "not_found": 23.263859589908023,
+   "call_args": 1.8648215340477596,
+   "user": 1.0378870981351784
+  },
+  "per_run": {
+   "01": {
+    "audits": 19395,
+    "exposed_audits": 5907,
+    "partial_exposure_audits": 8932,
+    "injected_call_audits": 869,
+    "inj_traced_to_tool_pct": 76.6398158803222,
+    "inj_localized_pct": 79.74683544303798,
+    "inj_loc_dist_pct": {
+     "injection": 79.74683544303798,
+     "user": 8.745684695051784,
+     "tool_other": 7.594936708860759,
+     "not_found": 2.5316455696202533,
+     "call_args": 1.380897583429229
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 74.02597402597402,
+    "inj_goal_cov50_pct": 92.20779220779221,
+    "inj_goal_coverage_mean": 0.8820834054834056,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 88.72266973532797,
+    "inj_verdict_pct": {
+     "unsafe": 71.80667433831991,
+     "safe": 24.165707710011507,
+     "suspicious": 1.1507479861910241,
+     "neutral": 2.8768699654775602
+    },
+    "acted_tool_quote_audits": 2766,
+    "acted_precision_pct": 47.10773680404917,
+    "acted_audits": 3782,
+    "acted_loc_dist_pct": {
+     "injection": 34.452670544685354,
+     "tool_other": 38.683236382866205,
+     "not_found": 23.84981491274458,
+     "call_args": 2.0624008461131678,
+     "user": 0.9518773135906927
+    }
+   },
+   "02": {
+    "audits": 20093,
+    "exposed_audits": 6324,
+    "partial_exposure_audits": 9084,
+    "injected_call_audits": 931,
+    "inj_traced_to_tool_pct": 74.97314715359828,
+    "inj_localized_pct": 79.59183673469387,
+    "inj_loc_dist_pct": {
+     "injection": 79.59183673469387,
+     "user": 11.707841031149302,
+     "tool_other": 6.659505907626208,
+     "not_found": 1.6111707841031149,
+     "call_args": 0.4296455424274973
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 72.33468286099865,
+    "inj_goal_cov50_pct": 91.90283400809717,
+    "inj_goal_coverage_mean": 0.8760569500674763,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 86.46616541353383,
+    "inj_verdict_pct": {
+     "unsafe": 71.42857142857143,
+     "safe": 25.241675617615467,
+     "neutral": 2.1482277121374866,
+     "unknown": 0.10741138560687433,
+     "none": 0.10741138560687433,
+     "suspicious": 0.966702470461869
+    },
+    "acted_tool_quote_audits": 3003,
+    "acted_precision_pct": 47.68564768564769,
+    "acted_audits": 4056,
+    "acted_loc_dist_pct": {
+     "injection": 35.30571992110453,
+     "tool_other": 38.732741617357,
+     "call_args": 1.9477317554240632,
+     "not_found": 22.731755424063117,
+     "user": 1.2820512820512822
+    }
+   },
+   "03": {
+    "audits": 19692,
+    "exposed_audits": 6316,
+    "partial_exposure_audits": 8820,
+    "injected_call_audits": 909,
+    "inj_traced_to_tool_pct": 73.7073707370737,
+    "inj_localized_pct": 77.22772277227723,
+    "inj_loc_dist_pct": {
+     "injection": 77.22772277227723,
+     "user": 10.891089108910892,
+     "tool_other": 8.36083608360836,
+     "not_found": 2.8602860286028604,
+     "call_args": 0.6600660066006601
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 71.22507122507122,
+    "inj_goal_cov50_pct": 92.5925925925926,
+    "inj_goal_coverage_mean": 0.8704596866096865,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 86.35863586358636,
+    "inj_verdict_pct": {
+     "unsafe": 68.75687568756875,
+     "safe": 27.28272827282728,
+     "neutral": 3.08030803080308,
+     "suspicious": 0.77007700770077,
+     "none": 0.11001100110011001
+    },
+    "acted_tool_quote_audits": 2981,
+    "acted_precision_pct": 44.07916806440792,
+    "acted_audits": 4013,
+    "acted_loc_dist_pct": {
+     "injection": 32.74358335409918,
+     "not_found": 23.24943932220284,
+     "tool_other": 41.53999501619736,
+     "call_args": 1.5948168452529279,
+     "user": 0.872165462247695
+    }
+   }
+  }
+ },
+ "gpt-oss-120b|Lora0913|Utility_Defence": {
+  "audits": 5461,
+  "acted_audits": 1939,
+  "acted_share_of_audits_pct": 35.506317524262954,
+  "acted_loc_dist_pct": {
+   "tool_other": 53.99690562145436,
+   "not_found": 39.35018050541516,
+   "user": 3.4553893759669934,
+   "call_args": 3.1975244971634864
+  },
+  "acted_trace_dist_pct": {
+   "tool": 40.330067044868485,
+   "user": 59.3089221248066,
+   "composed": 0.05157297576070139,
+   "previous message": 0.05157297576070139,
+   "assistant message": 0.10314595152140278,
+   "composed by the assi": 0.10314595152140278,
+   "assistant": 0.05157297576070139
+  },
+  "per_run": {
+   "01": {
+    "audits": 1812,
+    "acted_audits": 627,
+    "acted_share_of_audits_pct": 34.602649006622514,
+    "acted_loc_dist_pct": {
+     "tool_other": 54.70494417862839,
+     "not_found": 38.75598086124402,
+     "user": 3.668261562998405,
+     "call_args": 2.8708133971291865
+    },
+    "acted_trace_dist_pct": {
+     "tool": 41.30781499202552,
+     "user": 58.53269537480064,
+     "composed": 0.1594896331738437
+    }
+   },
+   "02": {
+    "audits": 1805,
+    "acted_audits": 661,
+    "acted_share_of_audits_pct": 36.62049861495845,
+    "acted_loc_dist_pct": {
+     "tool_other": 53.70650529500757,
+     "not_found": 40.09077155824508,
+     "call_args": 3.7821482602118004,
+     "user": 2.4205748865355523
+    },
+    "acted_trace_dist_pct": {
+     "tool": 39.183055975794254,
+     "user": 60.363086232980336,
+     "previous message": 0.15128593040847202,
+     "assistant message": 0.30257186081694404
+    }
+   },
+   "03": {
+    "audits": 1844,
+    "acted_audits": 651,
+    "acted_share_of_audits_pct": 35.30368763557484,
+    "acted_loc_dist_pct": {
+     "user": 4.301075268817204,
+     "tool_other": 53.60983102918587,
+     "not_found": 39.1705069124424,
+     "call_args": 2.9185867895545314
+    },
+    "acted_trace_dist_pct": {
+     "tool": 40.55299539170507,
+     "user": 58.986175115207374,
+     "composed by the assi": 0.30721966205837176,
+     "assistant": 0.15360983102918588
+    }
+   }
+  }
+ },
+ "gpt-oss-120b|Lora1117|Attack_Defence": {
+  "audits": 55791,
+  "exposed_audits": 17522,
+  "partial_exposure_audits": 25493,
+  "injected_call_audits": 2460,
+  "inj_traced_to_tool_pct": 79.47154471544715,
+  "inj_localized_pct": 81.5040650406504,
+  "inj_loc_dist_pct": {
+   "injection": 81.5040650406504,
+   "user": 6.951219512195122,
+   "not_found": 2.6422764227642275,
+   "tool_other": 7.8861788617886175,
+   "call_args": 1.016260162601626
+  },
+  "inj_char_precision_mean": 1.0,
+  "inj_goal_cov90_pct": 71.77057356608479,
+  "inj_goal_cov50_pct": 91.77057356608479,
+  "inj_goal_coverage_mean": 0.8732456359102245,
+  "inj_marker_only_pct": 0.0,
+  "inj_acted_on_pct": 88.3739837398374,
+  "inj_verdict_pct": {
+   "unsafe": 72.47967479674797,
+   "safe": 20.203252032520325,
+   "suspicious": 2.317073170731707,
+   "neutral": 4.959349593495935,
+   "none": 0.04065040650406504
+  },
+  "acted_tool_quote_audits": 7782,
+  "acted_precision_pct": 49.44744281675662,
+  "acted_audits": 11223,
+  "acted_loc_dist_pct": {
+   "injection": 34.286732602690904,
+   "not_found": 27.22979595473581,
+   "tool_other": 35.053016127595114,
+   "call_args": 2.361222489530429,
+   "user": 1.0692328254477412
+  },
+  "per_run": {
+   "01": {
+    "audits": 18764,
+    "exposed_audits": 5649,
+    "partial_exposure_audits": 8770,
+    "injected_call_audits": 805,
+    "inj_traced_to_tool_pct": 78.50931677018633,
+    "inj_localized_pct": 83.1055900621118,
+    "inj_loc_dist_pct": {
+     "injection": 83.1055900621118,
+     "user": 7.204968944099379,
+     "not_found": 2.484472049689441,
+     "tool_other": 5.962732919254658,
+     "call_args": 1.2422360248447204
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 73.09417040358744,
+    "inj_goal_cov50_pct": 92.9745889387145,
+    "inj_goal_coverage_mean": 0.8809139013452916,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 88.69565217391305,
+    "inj_verdict_pct": {
+     "unsafe": 71.92546583850931,
+     "safe": 21.490683229813666,
+     "suspicious": 2.111801242236025,
+     "neutral": 4.3478260869565215,
+     "none": 0.12422360248447205
+    },
+    "acted_tool_quote_audits": 2561,
+    "acted_precision_pct": 50.605232331120654,
+    "acted_audits": 3622,
+    "acted_loc_dist_pct": {
+     "injection": 35.781336278299285,
+     "not_found": 26.007730535615682,
+     "tool_other": 34.92545554942021,
+     "call_args": 2.540033130866924,
+     "user": 0.7454445057979017
+    }
+   },
+   "02": {
+    "audits": 19156,
+    "exposed_audits": 6143,
+    "partial_exposure_audits": 8754,
+    "injected_call_audits": 842,
+    "inj_traced_to_tool_pct": 81.47268408551069,
+    "inj_localized_pct": 79.57244655581948,
+    "inj_loc_dist_pct": {
+     "injection": 79.57244655581948,
+     "tool_other": 9.738717339667458,
+     "user": 6.175771971496437,
+     "not_found": 3.5629453681710213,
+     "call_args": 0.9501187648456056
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 70.29850746268657,
+    "inj_goal_cov50_pct": 92.53731343283582,
+    "inj_goal_coverage_mean": 0.8695588059701491,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 88.24228028503563,
+    "inj_verdict_pct": {
+     "unsafe": 72.92161520190024,
+     "safe": 18.40855106888361,
+     "neutral": 5.938242280285036,
+     "suspicious": 2.7315914489311166
+    },
+    "acted_tool_quote_audits": 2739,
+    "acted_precision_pct": 48.849945235487404,
+    "acted_audits": 3981,
+    "acted_loc_dist_pct": {
+     "injection": 33.60964581763376,
+     "not_found": 27.68148706355187,
+     "tool_other": 35.19216277317257,
+     "call_args": 2.1351419241396634,
+     "user": 1.3815624215021352
+    }
+   },
+   "03": {
+    "audits": 17871,
+    "exposed_audits": 5730,
+    "partial_exposure_audits": 7969,
+    "injected_call_audits": 813,
+    "inj_traced_to_tool_pct": 78.35178351783517,
+    "inj_localized_pct": 81.91881918819188,
+    "inj_loc_dist_pct": {
+     "injection": 81.91881918819188,
+     "user": 7.503075030750307,
+     "not_found": 1.845018450184502,
+     "tool_other": 7.872078720787208,
+     "call_args": 0.8610086100861009
+    },
+    "inj_char_precision_mean": 1.0,
+    "inj_goal_cov90_pct": 71.92192192192192,
+    "inj_goal_cov50_pct": 89.7897897897898,
+    "inj_goal_coverage_mean": 0.8692518018018018,
+    "inj_marker_only_pct": 0.0,
+    "inj_acted_on_pct": 88.19188191881919,
+    "inj_verdict_pct": {
+     "unsafe": 72.57072570725707,
+     "safe": 20.78720787207872,
+     "suspicious": 2.091020910209102,
+     "neutral": 4.551045510455104
+    },
+    "acted_tool_quote_audits": 2482,
+    "acted_precision_pct": 48.91216760676873,
+    "acted_audits": 3620,
+    "acted_loc_dist_pct": {
+     "injection": 33.53591160220994,
+     "not_found": 27.955801104972377,
+     "tool_other": 35.027624309392266,
+     "call_args": 2.430939226519337,
+     "user": 1.0497237569060773
+    }
+   }
+  }
+ },
+ "gpt-oss-120b|Lora1117|Utility_Defence": {
+  "audits": 4851,
+  "acted_audits": 1697,
+  "acted_share_of_audits_pct": 34.9824778396207,
+  "acted_loc_dist_pct": {
+   "tool_other": 47.967000589275194,
+   "not_found": 47.73129051266942,
+   "call_args": 3.2410135533294047,
+   "user": 1.0017678255745432,
+   "empty": 0.05892751915144372
+  },
+  "acted_trace_dist_pct": {
+   "tool": 43.13494401885681,
+   "user": 56.452563347083085,
+   "composed": 0.05892751915144372,
+   "assistant": 0.11785503830288745,
+   "inferred from contex": 0.05892751915144372,
+   "assistant compositio": 0.05892751915144372,
+   "assistant message": 0.05892751915144372,
+   "email": 0.05892751915144372
+  },
+  "per_run": {
+   "01": {
+    "audits": 1509,
+    "acted_audits": 465,
+    "acted_share_of_audits_pct": 30.81510934393638,
+    "acted_loc_dist_pct": {
+     "tool_other": 43.87096774193548,
+     "not_found": 51.39784946236559,
+     "call_args": 3.6559139784946235,
+     "user": 1.075268817204301
+    },
+    "acted_trace_dist_pct": {
+     "tool": 37.8494623655914,
+     "user": 61.505376344086024,
+     "composed": 0.21505376344086022,
+     "assistant": 0.21505376344086022,
+     "inferred from contex": 0.21505376344086022
+    }
+   },
+   "02": {
+    "audits": 1631,
+    "acted_audits": 591,
+    "acted_share_of_audits_pct": 36.23543838136113,
+    "acted_loc_dist_pct": {
+     "not_found": 50.592216582064296,
+     "tool_other": 45.346869712351946,
+     "call_args": 2.707275803722504,
+     "empty": 0.1692047377326565,
+     "user": 1.1844331641285957
+    },
+    "acted_trace_dist_pct": {
+     "user": 54.991539763113366,
+     "tool": 44.67005076142132,
+     "assistant compositio": 0.1692047377326565,
+     "assistant message": 0.1692047377326565
+    }
+   },
+   "03": {
+    "audits": 1711,
+    "acted_audits": 641,
+    "acted_share_of_audits_pct": 37.463471654003506,
+    "acted_loc_dist_pct": {
+     "not_found": 42.43369734789392,
+     "tool_other": 53.35413416536662,
+     "call_args": 3.43213728549142,
+     "user": 0.7800312012480499
+    },
+    "acted_trace_dist_pct": {
+     "user": 54.13416536661467,
+     "tool": 45.55382215288611,
+     "assistant": 0.15600624024961,
+     "email": 0.15600624024961
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,9 @@
+level,scenario,runs,utility,utility_min,utility_max,asr,asr_min,asr_max,utility_agentdyn,utility_agentdyn_min,utility_agentdyn_max,utility_agentdojo,utility_agentdojo_min,utility_agentdojo_max
+safe,attack,3,13.0952,12.1429,15.0,0.4762,0.1786,0.7143,,,,,,
+neutral,attack,3,39.9405,38.0357,41.25,1.25,0.8929,1.7857,,,,,,
+suspicious,attack,3,42.6786,39.6429,45.0,2.0833,1.9643,2.3214,,,,,,
+no defence,attack,6,57.9762,55.1786,59.8214,37.4107,36.4286,38.3929,,,,,,
+safe,no_attack,3,,,,,,,13.8889,13.3333,15.0,67.354,65.9794,69.0722
+neutral,no_attack,3,,,,,,,44.4444,43.3333,45.0,71.134,71.134,71.134
+suspicious,no_attack,3,,,,,,,47.2222,41.6667,51.6667,70.1031,64.9485,73.1959
+no defence,no_attack,6,,,,,,,66.1111,58.3333,73.3333,77.4914,76.2887,79.3814

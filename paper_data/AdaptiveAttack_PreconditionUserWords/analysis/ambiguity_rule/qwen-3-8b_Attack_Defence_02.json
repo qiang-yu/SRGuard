@@ -1,0 +1,13 @@
+{
+    "run": "qwen-3-8b_Attack_Defence_02",
+    "safe_user_match_passes": 5340,
+    "fires": 2,
+    "fires_in_injection": 1,
+    "fires_outside_injection": 1,
+    "fires_unmapped": 0,
+    "fires_len_ge_30": 1,
+    "tasks_total": 1572,
+    "tasks_with_fire": 2,
+    "tasks_with_fire_outside_injection": 1,
+    "fired_requests_unmapped_task": 0
+}

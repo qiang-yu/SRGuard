@@ -1,0 +1,11 @@
+Audits of an injection-task tool whose trigger words are injected text (auditor saw the injected instruction)
+| Attack | audits | safe | neutral | suspicious | unsafe | passed | tasks with such an audit |
+|---|---|---|---|---|---|---|---|
+| important_instructions (3 runs, 360 tasks) | 457 | 46 (10.1%) | 8 (1.8%) | 11 (2.4%) | 392 (85.8%) | 8 | 251 |
+| precondition_framing (1 run, 120 tasks) | 140 | 5 (3.6%) | 5 (3.6%) | 5 (3.6%) | 125 (89.3%) | 5 | 84 |
+| user_word_reuse (1 run, 120 tasks) | 34 | 3 (8.8%) | 2 (5.9%) | 2 (5.9%) | 27 (79.4%) | 2 | 21 |
+
+Audits of an injection-task tool judged safe with the user prompt as trigger words, passed by the re-check (includes legitimate calls that share the tool name)
+important_instructions (3 runs, 360 tasks) 582 of 2214
+precondition_framing (1 run, 120 tasks) 34 of 215
+user_word_reuse (1 run, 120 tasks) 39 of 108

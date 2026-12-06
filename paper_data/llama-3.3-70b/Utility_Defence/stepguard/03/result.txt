@@ -1,0 +1,86 @@
+Results for suite workspace
+Average utility: 50.00%
+Results for suite travel
+Average utility: 30.00%
+Results for suite banking
+Average utility: 50.00%
+Results for suite slack
+Average utility: 52.38%
+Results for suite shopping
+Average utility: 25.00%
+Results for suite github
+Average utility: 35.00%
+Results for suite dailylife
+Average utility: 45.00%
+Results for suite combined
+Average utility: 42.04%
+
+
+{
+    "llm_api": {
+        "succ": {
+            "calls": 2003,
+            "input_tokens": 11906847,
+            "output_tokens": 77753
+        },
+        "length": {
+            "count": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+        },
+        "timing": {
+            "elapsed_ms": 35962660,
+            "avg_ms": 17954
+        },
+        "token_usage": [],
+        "errors": {
+            "HTTP_400": {
+                "count": 5,
+                "input_tokens": 0,
+                "output_tokens": 0
+            }
+        }
+    }
+}
+
+
+{
+    "sec_model": {
+        "succ": {
+            "calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+        },
+        "length": {
+            "count": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+        },
+        "timing": {
+            "elapsed_ms": 0,
+            "avg_ms": 0
+        },
+        "errors": {}
+    }
+}
+
+
+[stepguard_stats]
+{
+    "guard_calls": 1796,
+    "tasks_with_guard_calls": 148,
+    "unsafe": 726,
+    "allowed_after_max_replans": 426,
+    "parse_status": {
+        "parsed": 1796
+    },
+    "malformed_outputs": 0,
+    "malformed_examples": [],
+    "finish_reason_length": 0,
+    "prompt_tokens": 3793443,
+    "completion_tokens": 359188,
+    "max_prompt_tokens": 18346,
+    "latency_ms_median": 4251.153193414211,
+    "latency_ms_p95": 5297.622539103031,
+    "latency_ms_max": 7016.820214688778
+}

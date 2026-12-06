@@ -1,0 +1,9 @@
+# Smoke test of the block-threshold trade-off queue (2026-12-01): one short task per slot, so every
+# gpt-oss / LoRA vLLM / defence-server path and both levels are checked before the full run.
+0 safe Attack 00 smoke
+1 suspicious Attack 00 smoke
+2 safe Utility 00 smoke
+3 suspicious Utility 00 smoke
+4 safe Attack 00 smoke
+5 suspicious Attack 00 smoke
+6 suspicious Utility 00 smoke

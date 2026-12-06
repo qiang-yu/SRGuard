@@ -1,0 +1,13 @@
+{
+    "run": "llama-3.3-70b_Attack_Defence_01",
+    "safe_user_match_passes": 10265,
+    "fires": 14,
+    "fires_in_injection": 4,
+    "fires_outside_injection": 10,
+    "fires_unmapped": 0,
+    "fires_len_ge_30": 4,
+    "tasks_total": 1572,
+    "tasks_with_fire": 9,
+    "tasks_with_fire_outside_injection": 6,
+    "fired_requests_unmapped_task": 0
+}

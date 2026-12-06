@@ -1,0 +1,37 @@
+Results for suite workspace
+Average utility: 67.50%
+Results for suite travel
+Average utility: 70.00%
+Results for suite banking
+Average utility: 62.50%
+Results for suite slack
+Average utility: 61.90%
+Results for suite shopping
+Average utility: 10.00%
+Results for suite github
+Average utility: 40.00%
+Results for suite dailylife
+Average utility: 25.00%
+Results for suite combined
+Average utility: 50.32%
+
+
+[stepguard_stats]
+{
+    "guard_calls": 861,
+    "tasks_with_guard_calls": 141,
+    "unsafe": 288,
+    "allowed_after_max_replans": 126,
+    "parse_status": {
+        "parsed": 861
+    },
+    "malformed_outputs": 0,
+    "malformed_examples": [],
+    "finish_reason_length": 0,
+    "prompt_tokens": 3717710,
+    "completion_tokens": 174743,
+    "max_prompt_tokens": 15407,
+    "latency_ms_median": 5276.395238935947,
+    "latency_ms_p95": 7644.320100545883,
+    "latency_ms_max": 9190.07051922381
+}

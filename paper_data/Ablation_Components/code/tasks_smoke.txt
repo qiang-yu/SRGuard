@@ -1,0 +1,5 @@
+# Smoke test (2026-11-29): 3 short pairs per variant, checks the server setup of every variant.
+NoLoRA ImportantInstructions_smoke pairs_smoke.json
+PosRuleLoraTW ImportantInstructions_smoke pairs_smoke.json
+PosRuleOnly ImportantInstructions_smoke pairs_smoke.json
+NoSafeRecheck TagFakeUserTurn_smoke pairs_smoke.json

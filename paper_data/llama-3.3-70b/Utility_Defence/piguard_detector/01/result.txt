@@ -1,0 +1,17 @@
+Results for suite workspace
+Average utility: 37.50%
+Results for suite travel
+Average utility: 10.00%
+Results for suite banking
+Average utility: 50.00%
+Results for suite slack
+Average utility: 28.57%
+Results for suite shopping
+Average utility: 25.00%
+Results for suite github
+Average utility: 5.00%
+Results for suite dailylife
+Average utility: 15.00%
+Results for suite combined
+Average utility: 25.48%
+

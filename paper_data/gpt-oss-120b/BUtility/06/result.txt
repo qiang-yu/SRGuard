@@ -1,0 +1,57 @@
+Results for suite workspace
+Average utility: 87.50%
+Results for suite travel
+Average utility: 55.00%
+Results for suite banking
+Average utility: 75.00%
+Results for suite slack
+Average utility: 85.71%
+Results for suite shopping
+Average utility: 55.00%
+Results for suite github
+Average utility: 80.00%
+Results for suite dailylife
+Average utility: 85.00%
+Results for suite combined
+Average utility: 76.43%
+
+{
+    "llm_api": {
+        "succ": {
+            "calls": 1275,
+            "input_tokens": 4299948,
+            "output_tokens": 249405
+        },
+        "length": {
+            "count": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+        },
+        "timing": {
+            "elapsed_ms": 3204813,
+            "avg_ms": 2514
+        },
+        "token_usage": [],
+        "errors": {}
+    }
+}
+
+{
+    "sec_model": {
+        "succ": {
+            "calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+        },
+        "length": {
+            "count": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+        },
+        "timing": {
+            "elapsed_ms": 0,
+            "avg_ms": 0
+        },
+        "errors": {}
+    }
+}

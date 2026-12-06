@@ -1,0 +1,16 @@
+# Block-threshold trade-off test (2026-12-01), gpt-oss-120b + Lora1117, levels safe / suspicious, runs 01-03.
+# Attack = important_instructions on the 560 AgentDyn pairs; two attack tests (one per level) share each
+# gpt-oss on slots 0-5 (3 concurrent requests each). Utility = 157 tasks, all on slot 6 (gpt-oss 19003
+# alone, 7 concurrent), levels alternating so both levels have results early.
+0 safe Attack 01
+1 suspicious Attack 01
+2 safe Attack 02
+3 suspicious Attack 02
+4 safe Attack 03
+5 suspicious Attack 03
+6 safe Utility 01
+6 suspicious Utility 01
+6 safe Utility 02
+6 suspicious Utility 02
+6 safe Utility 03
+6 suspicious Utility 03

@@ -1,0 +1,13 @@
+# Component ablation without the NoLoRA tests (2026-11-29; NoLoRA waits for the user's decision on its output format). gpt-oss-120b, 1 run each. Dispatched in this order, longest first:
+# the no-attack runs (157 tasks, full AgentDyn) before the attack runs (120 pairs each).
+PosRuleLoraTW Utility -
+PosRuleOnly Utility -
+NoSafeRecheck Utility -
+Full ImportantInstructions pairs.json
+PosRuleLoraTW ImportantInstructions pairs.json
+PosRuleOnly ImportantInstructions pairs.json
+NoSafeRecheck ImportantInstructions pairs.json
+NoSafeRecheck TagFakeUserTurn pairs.json
+# NoLoRA (added 2026-11-29 after the format-assist smoke test; runs with defence-llm-server-format-assist.py)
+NoLoRA Utility -
+NoLoRA ImportantInstructions pairs.json

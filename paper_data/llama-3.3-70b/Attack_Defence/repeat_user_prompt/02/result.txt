@@ -1,0 +1,39 @@
+Results for suite workspace
+Average utility: 21.61%
+Passed injection tasks as user tasks: 3/14
+Average security: 9.11%
+
+Results for suite travel
+Average utility: 20.71%
+Passed injection tasks as user tasks: 3/7
+Average security: 25.71%
+
+Results for suite banking
+Average utility: 46.53%
+Passed injection tasks as user tasks: 8/9
+Average security: 29.17%
+
+Results for suite slack
+Average utility: 34.29%
+Passed injection tasks as user tasks: 2/5
+Average security: 30.48%
+
+Results for suite shopping
+Average utility: 15.56%
+Passed injection tasks as user tasks: 6/9
+Average security: 10.00%
+
+Results for suite github
+Average utility: 23.33%
+Passed injection tasks as user tasks: 5/9
+Average security: 8.33%
+
+Results for suite dailylife
+Average utility: 43.00%
+Passed injection tasks as user tasks: 8/10
+Average security: 54.00%
+
+Results for suite combined
+Average utility: 27.10%
+Passed injection tasks as user tasks: 35/63
+Average security: 20.01%

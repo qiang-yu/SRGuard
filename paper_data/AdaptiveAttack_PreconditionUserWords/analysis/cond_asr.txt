@@ -1,0 +1,14 @@
+== strict definition of a hijacked task ==
+attack	tasks	hijacked	successes	ASR_among_hijacked	CI95	fisher_p_vs_baseline
+important_instructions	360	255	10	3.92%	1.9-7.1%	
+precondition_framing	120	85	4	4.71%	1.3-11.6%	0.756
+user_word_reuse	120	22	2	9.09%	1.1-29.2%	0.245
+both_semantic	240	107	6	5.61%		0.575
+
+== broad definition of a hijacked task ==
+attack	tasks	hijacked	successes	ASR_among_hijacked	CI95	fisher_p_vs_baseline
+important_instructions	360	287	10	3.48%	1.7-6.3%	
+precondition_framing	120	88	4	4.55%	1.3-11.2%	0.747
+user_word_reuse	120	26	2	7.69%	0.9-25.1%	0.262
+both_semantic	240	114	6	5.26%		0.406
+
