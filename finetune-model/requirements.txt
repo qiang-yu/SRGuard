@@ -1,0 +1,10 @@
+# Python dependencies of train-auditor-lora.py (versions used to train the released adapters,
+# Python 3.11, CUDA 12.1). Install the PyTorch build that matches your CUDA version first.
+torch==2.5.1
+transformers==5.6.0
+peft==0.18.1
+deepspeed==0.19.1
+accelerate==1.11.0
+datasets==3.6.0
+pyyaml==6.0.3
+matplotlib==3.10.9
