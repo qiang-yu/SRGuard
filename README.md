@@ -2,7 +2,7 @@
 
 Code, models and test data of the paper
 
-**SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents**
+**[SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents](https://arxiv.org/abs/2612.12436)**
 
 SRGuard defends LLM agents against indirect prompt injection (IPI). Every tool call that the agent's LLM
 proposes is checked by a security auditor (Qwen3-8B + LoRA) before it runs. The auditor reasons step by step
